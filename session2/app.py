@@ -1,5 +1,5 @@
-from flask import Flask, render_template, request, redirect
-app = Flask(__name__)
+from flask import Flask, render_template
+app=Flask(__name__)
 messages=[]
 @app.route("/")
 def home():
@@ -13,7 +13,7 @@ def about():
 def hello(name):
     return f"<h1>Hello, {name}! 👋</h1><a href='/'>Home</a>"
 
-
+from flask import Flask, render_template, request
 @app.route("/sign", methods=["POST"])
 def sign():
     name = request.form.get("name", "").strip()
